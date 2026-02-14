@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Website</title>
+    <link rel="stylesheet" href="Style.css">
+    <!-- Google Fonts: Poppins for text, Great Vibes for romantic headings -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button id="muteButton" aria-pressed="false" title="Mute / Unmute" aria-label="Mute button">🔊</button>
+    <!-- romantic background image container -->
+    <div id="heroBackground" aria-hidden="true"></div>
+    <div class="question">
+        <p>Will you be my Valentine?</p>
+        <div class="answers">
+            <button id="yesButton">Yes</button>
+            <button id="noButton">No</button>
+        </div>
+    </div>
+    <div id="yayText" class="hidden">Yay!</div>
+    <div id="fireworksContainer">
+        <canvas id="fireworksCanvas"></canvas>
+    </div>
+    <!-- Romantic hearts background canvas (behind fireworks) -->
+    <div id="heartsContainer">
+        <canvas id="heartsCanvas"></canvas>
+    </div>
+
+    <!-- Inline SVG teddies (replace GIFs) -->
+    <svg id="teddyLeft" class="teddy" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Left teddy bear">
+        <title>Left teddy bear</title>
+        <g>
+            <circle cx="70" cy="70" r="40" fill="#c77b3d" />
+            <circle cx="46" cy="46" r="18" fill="#c77b3d" />
+            <circle cx="94" cy="46" r="18" fill="#c77b3d" />
+            <circle id="leftEyeL" class="eye" cx="60" cy="70" r="6" fill="#2b2b2b" />
+            <circle id="leftEyeR" class="eye" cx="80" cy="70" r="6" fill="#2b2b2b" />
+            <ellipse cx="70" cy="85" rx="12" ry="8" fill="#7a4b2b" />
+            <path d="M62 88 q8 8 16 0" stroke="#7a4b2b" stroke-width="2" fill="none" />
+        </g>
+    </svg>
+
+    <svg id="teddyRight" class="teddy" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Right teddy bear">
+        <title>Right teddy bear</title>
+        <g>
+            <circle cx="70" cy="70" r="40" fill="#c77b3d" />
+            <circle cx="46" cy="46" r="18" fill="#c77b3d" />
+            <circle cx="94" cy="46" r="18" fill="#c77b3d" />
+            <circle id="rightEyeL" class="eye" cx="60" cy="70" r="6" fill="#2b2b2b" />
+            <circle id="rightEyeR" class="eye" cx="80" cy="70" r="6" fill="#2b2b2b" />
+            <ellipse cx="70" cy="85" rx="12" ry="8" fill="#7a4b2b" />
+            <path d="M62 88 q8 8 16 0" stroke="#7a4b2b" stroke-width="2" fill="none" />
+        </g>
+    </svg>
+
+    <script src="script.js"></script>
+</body>
+</html>
